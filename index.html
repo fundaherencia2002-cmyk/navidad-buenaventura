@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apadrina un Niño de Buenaventura · Fundación Herencia Ancestral Afrocolombiana</title>
+  <meta
+    name="description"
+    content="Campaña Navideña 2026: Ayúdanos a llevar 200 regalos a niños y niñas de 1 a 13 años en Buenaventura antes del 20 de diciembre. Fundación Herencia Ancestral Afrocolombiana (NIT 805023216)."
+  />
+
+  <!-- Open Graph / WhatsApp / Redes Sociales -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://navidad.herenciaafro.org/" />
+  <meta property="og:title" content="Apadrina un Niño de Buenaventura · Meta: 200 niños (1 a 13 años)" />
+  <meta
+    property="og:description"
+    content="Únete antes del 20 de diciembre. Donaciones por Nequi (313 632 6865), Bancolombia (605-000113-25) o acopio en Cali (Cra. 65 # 9-52)."
+  />
+  <meta property="og:image" content="https://navidad.herenciaafro.org/img/og-cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="img/logo-fundacion.png" type="image/png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --emerald-950: #091a12;
+      --emerald-900: #0d2419;
+      --emerald-800: #143625;
+      --emerald-700: #1e4d35;
+      --emerald-100: #e3efe8;
+      --sage-card: #f1f5f2;
+      --ivory: #faf7f2;
+      --white: #ffffff;
+      --gold-600: #b45309;
+      --gold-500: #d97706;
+      --gold-400: #f59e0b;
+      --gold-100: #fef3c7;
+      --ink: #142019;
+      --muted: #4b5e53;
+      --border: #d7e2da;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --shadow-sm: 0 4px 16px rgba(13, 36, 25, 0.06);
+      --shadow-md: 0 12px 32px rgba(13, 36, 25, 0.11);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--ivory);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: "Fraunces", Georgia, serif;
+      line-height: 1.15;
+      letter-spacing: -0.015em;
+    }
+
+    img, video {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: min(1140px, 92%);
+      margin-inline: auto;
+    }
+
+    .section {
+      padding: 68px 0;
+    }
+
+    .section-alt {
+      background-color: var(--white);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--gold-100);
+      color: var(--gold-600);
+      border: 1px solid #fcd34d;
+    }
+
+    .section-head {
+      max-width: 720px;
+      margin-bottom: 36px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.85rem, 3.3vw, 2.55rem);
+      color: var(--emerald-900);
+      margin-top: 12px;
+      margin-bottom: 12px;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 1.04rem;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.96rem;
+      padding: 13px 22px;
+      border-radius: 12px;
+      border: 2px solid transparent;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: var(--gold-400);
+      color: var(--emerald-950);
+    }
+
+    .btn-primary:hover {
+      background: #fbbf24;
+    }
+
+    .btn-emerald {
+      background: var(--emerald-800);
+      color: var(--white);
+    }
+
+    .btn-emerald:hover {
+      background: var(--emerald-900);
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.42);
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: var(--white);
+    }
+
+    .btn-outline-dark {
+      background: var(--white);
+      color: var(--emerald-900);
+      border-color: var(--emerald-800);
+    }
+
+    .btn-outline-dark:hover {
+      background: var(--emerald-100);
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 247, 242, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      width: 46px;
+      height: 46px;
+      object-fit: contain;
+      border-radius: 10px;
+      background: var(--white);
+      padding: 3px;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 0.94rem;
+      color: var(--emerald-900);
+      line-height: 1.2;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--emerald-900);
+    }
+
+    .nav-links a {
+      text-decoration: none;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-600);
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(145deg, var(--emerald-950) 0%, var(--emerald-900) 55%, var(--emerald-800) 100%);
+      color: var(--white);
+      padding: 54px 0 64px;
+      border-bottom: 5px solid var(--gold-400);
+    }
+
+    .hero-grid {
+      display: grid;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.16);
+      border: 1px solid rgba(245, 158, 11, 0.55);
+      color: #fcd34d;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      padding: 7px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.4vw, 3.35rem);
+      margin-bottom: 16px;
+      color: var(--white);
+    }
+
+    .hero h1 span {
+      color: #fcd34d;
+    }
+
+    .hero-lead {
+      font-size: 1.07rem;
+      color: #d1fae5;
+      max-width: 58ch;
+      margin-bottom: 24px;
+    }
+
+    .hero-metrics {
+      display: grid;
+      gap: 14px;
+      background: rgba(9, 26, 18, 0.65);
+      border: 1px solid rgba(167, 243, 208, 0.22);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      margin-bottom: 26px;
+    }
+
+    .countdown-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .countdown-label {
+      font-size: 0.84rem;
+      color: #a7f3d0;
+      font-weight: 600;
+    }
+
+    .countdown-boxes {
+      display: flex;
+      gap: 10px;
+    }
+
+    .cd-box {
+      background: var(--emerald-800);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 6px 12px;
+      text-align: center;
+      min-width: 62px;
+    }
+
+    .cd-box strong {
+      display: block;
+      font-size: 1.2rem;
+      color: #fcd34d;
+      line-height: 1.1;
+    }
+
+    .cd-box span {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #d1fae5;
+    }
+
+    .progress-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--white);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 12px;
+      background: rgba(255, 255, 255, 0.14);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      min-width: 6px;
+      background: linear-gradient(90deg, var(--gold-400), #34d399);
+      border-radius: 999px;
+      transition: width 0.5s ease;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-visual {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 2px solid rgba(252, 211, 77, 0.35);
+      box-shadow: var(--shadow-md);
+      background: var(--emerald-950);
+    }
+
+    .hero-visual img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .hero-caption {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      background: rgba(9, 26, 18, 0.86);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 0.84rem;
+      color: #ecfdf5;
+    }
+
+    /* Credibility Strip */
+    .trust-strip {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .trust-item {
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: var(--sage-card);
+      border: 1px solid var(--border);
+    }
+
+    .trust-item strong {
+      display: block;
+      font-size: 1rem;
+      color: var(--emerald-900);
+    }
+
+    .trust-item span {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Story & Video */
+    .story-grid {
+      display: grid;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .video-card {
+      background: var(--emerald-950);
+      border-radius: var(--radius-lg);
+      padding: 14px;
+      box-shadow: var(--shadow-md);
+      max-width: 380px;
+      width: 100%;
+      margin-inline: auto;
+    }
+
+    .video-card video {
+      width: 100%;
+      border-radius: 14px;
+      aspect-ratio: 9 / 16;
+      background: #000;
+    }
+
+    .video-note {
+      color: #d1fae5;
+      font-size: 0.84rem;
+      text-align: center;
+      padding: 10px 6px 2px;
+    }
+
+    .territory-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 18px 0 24px;
+    }
+
+    .pill {
+      background: var(--emerald-100);
+      color: var(--emerald-900);
+      font-weight: 700;
+      font-size: 0.84rem;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+
+    .gift-ages {
+      display: grid;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .age-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold-400);
+      border-radius: 12px;
+      padding: 14px 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .age-card strong {
+      color: var(--emerald-900);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .age-card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .secondary-photo {
+      margin-top: 22px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .secondary-photo img {
+      width: 100%;
+      max-height: 360px;
+      object-fit: cover;
+      object-position: center 35%;
+    }
+
+    /* Ambassador Spotlight */
+    .ambassador-card {
+      display: grid;
+      gap: 28px;
+      align-items: center;
+      background: var(--emerald-900);
+      color: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .ambassador-photo {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 2px solid rgba(252, 211, 77, 0.45);
+      max-width: 360px;
+      width: 100%;
+      margin-inline: auto;
+    }
+
+    .ambassador-photo img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    .ambassador-copy h3 {
+      font-size: clamp(1.6rem, 2.8vw, 2.2rem);
+      margin: 12px 0;
+      color: var(--white);
+    }
+
+    .ambassador-copy p {
+      color: #d1fae5;
+      margin-bottom: 16px;
+    }
+
+    /* Donation Cards */
+    .donate-grid {
+      display: grid;
+      gap: 20px;
+    }
+
+    .donate-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .donate-tag {
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--emerald-700);
+    }
+
+    .donate-card h3 {
+      font-size: 1.38rem;
+      color: var(--emerald-900);
+      margin-top: 4px;
+    }
+
+    .account-box {
+      background: var(--sage-card);
+      border: 1px dashed var(--emerald-700);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--emerald-900);
+      letter-spacing: 0.02em;
+    }
+
+    .sponsor-panel {
+      margin-top: 28px;
+      background: var(--emerald-100);
+      border: 1px solid #b7d7c4;
+      border-radius: var(--radius-lg);
+      padding: 26px;
+    }
+
+    .sponsor-panel h3 {
+      font-size: 1.45rem;
+      color: var(--emerald-900);
+      margin-bottom: 8px;
+    }
+
+    .sponsor-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 16px 0 20px;
+    }
+
+    .sponsor-chip {
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 10px 16px;
+      border-radius: 999px;
+      border: 2px solid var(--emerald-800);
+      background: var(--white);
+      color: var(--emerald-900);
+      cursor: pointer;
+    }
+
+    .sponsor-chip.active {
+      background: var(--emerald-800);
+      color: var(--white);
+    }
+
+    /* Corporate / Institutional */
+    .corp-grid {
+      display: grid;
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+
+    .corp-card {
+      background: var(--sage-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+    }
+
+    .corp-card .tier {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--gold-600);
+    }
+
+    .corp-card h3 {
+      font-size: 1.32rem;
+      color: var(--emerald-900);
+      margin: 6px 0 8px;
+    }
+
+    .corp-card p {
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    .transparency-box {
+      background: var(--emerald-950);
+      color: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      display: grid;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .transparency-box h3 {
+      font-size: 1.6rem;
+      color: #fcd34d;
+      margin-bottom: 10px;
+    }
+
+    .transparency-box p {
+      color: #d1fae5;
+      margin-bottom: 14px;
+    }
+
+    .doc-list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 0.93rem;
+      color: #ecfdf5;
+    }
+
+    .corp-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--emerald-950);
+      color: #d1fae5;
+      padding: 44px 0 92px;
+      border-top: 4px solid var(--gold-400);
+    }
+
+    .footer-grid {
+      display: grid;
+      gap: 24px;
+    }
+
+    .footer-title {
+      color: var(--white);
+      font-weight: 800;
+      margin-bottom: 8px;
+      font-size: 1rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: grid;
+      gap: 6px;
+      font-size: 0.92rem;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: #fcd34d;
+    }
+
+    /* Floating WhatsApp & Toast */
+    .wa-float {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 60;
+      background: #16a34a;
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.92rem;
+      padding: 13px 18px;
+      border-radius: 999px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+      border: 2px solid #dcfce7;
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 82px;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--emerald-950);
+      color: var(--white);
+      border: 1px solid var(--gold-400);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 70;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (min-width: 760px) {
+      .nav-links {
+        display: flex;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.1fr 0.9fr;
+      }
+
+      .trust-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .story-grid {
+        grid-template-columns: 380px 1fr;
+      }
+
+      .gift-ages {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .ambassador-card {
+        grid-template-columns: 320px 1fr;
+        padding: 36px;
+      }
+
+      .donate-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .corp-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .transparency-box {
+        grid-template-columns: 1.3fr 0.7fr;
+        padding: 36px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1.3fr 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio">
+        <img
+          class="brand-logo"
+          src="img/logo-fundacion.png"
+          alt="Logo Fundación Herencia Ancestral Afrocolombiana"
+        />
+        <div class="brand-text">
+          <strong>Fundación Herencia Ancestral Afrocolombiana</strong>
+          <span>NIT 805023216 · Desde 2002</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#campana">La Campaña</a>
+        <a href="#donar">Cómo Donar</a>
+        <a href="#empresas">Empresas Aliadas</a>
+        <a href="#transparencia">Transparencia</a>
+      </nav>
+
+      <a class="btn btn-primary" href="#donar">Apadrinar</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-badge">Campaña Navideña 2026 · Cierre 20 de diciembre</span>
+          <h1>Apadrina un niño de Buenaventura <span>esta Navidad</span></h1>
+          <p class="hero-lead">
+            Nuestra meta es llevar <strong>200 regalos a niños y niñas de 1 a 13 años</strong> en barrios
+            periféricos, zonas de bajamar y corregimientos rurales de Buenaventura, incluidas familias
+            afectadas por el terremoto del 10 de agosto.
+          </p>
+
+          <div class="hero-metrics">
+            <div class="countdown-row">
+              <span class="countdown-label">Tiempo restante para el cierre de recepción (20 dic.):</span>
+              <div class="countdown-boxes" aria-label="Cuenta regresiva">
+                <div class="cd-box"><strong id="cd-days">14</strong><span>Días</span></div>
+                <div class="cd-box"><strong id="cd-hours">00</strong><span>Horas</span></div>
+                <div class="cd-box"><strong id="cd-mins">00</strong><span>Min</span></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="progress-head">
+                <span>Avance de campaña: <span id="gifts-count">0</span> de <span id="gifts-goal">200</span> niños</span>
+                <span id="gifts-pct">0%</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="200" aria-valuenow="0">
+                <div class="progress-fill" id="progress-fill"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#donar">Donar o Apadrinar ahora</a>
+            <a class="btn btn-outline-light" href="#empresas">Soy Empresa o Entidad Aliada</a>
+          </div>
+        </div>
+
+        <figure class="hero-visual">
+          <img
+            src="img/ninos-grupo.jpg"
+            alt="Niñas y niños de Buenaventura participantes de la campaña navideña"
+          />
+          <figcaption class="hero-caption">
+            <strong>200 niños y niñas (1 a 13 años)</strong> · Barrios periféricos, bajamar y zona rural de Buenaventura.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <section class="trust-strip" aria-label="Respaldo institucional">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <strong>Desde 2002 (24 años)</strong>
+          <span>Trayectoria social y humanitaria en el Pacífico</span>
+        </div>
+        <div class="trust-item">
+          <strong>NIT 805023216</strong>
+          <span>Entidad sin ánimo de lucro constituida en Colombia</span>
+        </div>
+        <div class="trust-item">
+          <strong>Acopio Cali: Cra. 65 # 9-52</strong>
+          <span>Recepción presencial y logística hacia Buenaventura</span>
+        </div>
+        <div class="trust-item">
+          <strong>Cuentas Verificadas</strong>
+          <span>Bancolombia y Nequi oficiales a nombre de la Fundación</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- HISTORIA Y VIDEO -->
+    <section class="section" id="campana">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">La Voz de los Niños</span>
+          <h2>Un regalo devuelve esperanza tras el terremoto del 10 de agosto</h2>
+          <p>
+            Desde el sismo del 10 de agosto, la Fundación Herencia Ancestral Afrocolombiana ha estado en territorio
+            entregando ayudas y acompañando a las familias más golpeadas, como puedes ver documentado en
+            <a href="https://herenciaafro.org" target="_blank" rel="noopener"><strong>herenciaafro.org</strong></a>.
+            Esta Navidad queremos llegar a <strong>200 niños y niñas entre 1 y 13 años</strong>.
+          </p>
+        </div>
+
+        <div class="story-grid">
+          <div class="video-card">
+            <video controls playsinline preload="metadata" poster="img/video-poster.jpg">
+              <source src="media/video-genesis.mp4" type="video/mp4" />
+              Tu navegador no puede reproducir video HTML5.
+            </video>
+            <p class="video-note">
+              Génesis Dayán Valencia invita a apoyar a sus compañeros en Buenaventura.
+            </p>
+          </div>
+
+          <div>
+            <h3>Territorios priorizados en Buenaventura</h3>
+            <div class="territory-pills">
+              <span class="pill">Barrio Lleras</span>
+              <span class="pill">La Playita (Bajamar)</span>
+              <span class="pill">Zaragoza</span>
+              <span class="pill">El Dagua</span>
+              <span class="pill">Bajo Calima</span>
+              <span class="pill">Barrios periféricos</span>
+            </div>
+
+            <h3>¿Qué regalos estamos recibiendo?</h3>
+            <p style="color: var(--muted); margin-top: 6px;">
+              Aceptamos <strong>juguetes nuevos</strong>, bicicletas, tablets educativas, ropa y útiles escolares,
+              o aportes económicos para comprarlos al por mayor en Cali.
+            </p>
+
+            <div class="gift-ages">
+              <div class="age-card">
+                <strong>Primera infancia (1 a 3 años)</strong>
+                <p>Bloques grandes, muñecos suaves, sonajeros, juegos didácticos y ropita.</p>
+              </div>
+              <div class="age-card">
+                <strong>Niñez (4 a 7 años)</strong>
+                <p>Balones, carritos, muñecas, sets de arte, libros para colorear y triciclos.</p>
+              </div>
+              <div class="age-card">
+                <strong>Preadolescentes (8 a 13 años)</strong>
+                <p>Bicicletas, tablets para estudiar, balones, juegos de mesa, morrales y útiles.</p>
+              </div>
+            </div>
+
+            <div class="secondary-photo">
+              <img
+                src="img/ninos-vertical.jpg"
+                alt="Grupo de niñas y niños reunidos con la Fundación en Buenaventura"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMBAJADORA BRIAN -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="ambassador-card">
+          <div class="ambassador-photo">
+            <img
+              src="img/brian-embajadora.jpg"
+              alt="Brian, Modelo Revelación Afrodescendiente nominada a Mejor Modelo 2026"
+            />
+          </div>
+          <div class="ambassador-copy">
+            <span class="eyebrow">Vocera de la Campaña</span>
+            <h3>Brian se suma por los 200 niños de Buenaventura</h3>
+            <p>
+              <strong>Brian</strong>, Modelo Revelación Afrodescendiente nominada a Mejor Modelo 2026,
+              respalda este llamado solidario para que personas, comercios y empresas se unan antes del
+              <strong>20 de diciembre</strong>.
+            </p>
+            <p>
+              Cada juguete o transferencia suma directamente para completar los 200 regalos de niños entre 1 y 13 años.
+            </p>
+            <a class="btn btn-primary" href="#donar">Quiero sumarme con mi aporte</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMO DONAR -->
+    <section class="section" id="donar">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Canales Oficiales de Donación</span>
+          <h2>¿Cómo puedes apadrinar hoy?</h2>
+          <p>
+            Todos los aportes se reciben exclusivamente en las cuentas oficiales de la Fundación o en nuestro
+            punto de acopio en Cali.
+          </p>
+        </div>
+
+        <div class="donate-grid">
+          <article class="donate-card">
+            <div>
+              <span class="donate-tag">Transferencia rápida</span>
+              <h3>Nequi Fundación</h3>
+              <p style="color: var(--muted); margin: 10px 0 14px;">
+                Ideal si deseas aportar el valor de 1 o varios regalos sin desplazarte.
+              </p>
+              <div class="account-box" id="nequi-num">313 632 6865</div>
+            </div>
+            <button class="btn btn-emerald" type="button" data-copy="3136326865" data-label="Nequi copiado: 313 632 6865">
+              Copiar número Nequi
+            </button>
+          </article>
+
+          <article class="donate-card">
+            <div>
+              <span class="donate-tag">Cuenta institucional</span>
+              <h3>Bancolombia Ahorros</h3>
+              <p style="color: var(--muted); margin: 10px 0 14px;">
+                A nombre de <strong>Fundación Herencia Ancestral Afrocolombiana</strong> · NIT <strong>805023216</strong>.
+              </p>
+              <div class="account-box" id="banco-num">605-000113-25</div>
+            </div>
+            <div style="display: grid; gap: 10px;">
+              <button class="btn btn-emerald" type="button" data-copy="60500011325" data-label="Cuenta Bancolombia copiada: 605-000113-25">
+                Copiar cuenta Bancolombia
+              </button>
+              <a class="btn btn-outline-dark" href="docs/certificacion-bancaria-bancolombia.pdf" target="_blank" rel="noopener">
+                Ver Certificación Bancaria (PDF)
+              </a>
+            </div>
+          </article>
+
+          <article class="donate-card">
+            <div>
+              <span class="donate-tag">Entrega presencial en Cali</span>
+              <h3>Punto de Acopio</h3>
+              <p style="color: var(--muted); margin: 10px 0 14px;">
+                Recibimos juguetes nuevos, bicicletas, ropa, útiles escolares y tablets hasta el <strong>20 de diciembre</strong>.
+              </p>
+              <div class="account-box">Cra. 65 # 9-52, Cali</div>
+            </div>
+            <div style="display: grid; gap: 10px;">
+              <a
+                class="btn btn-emerald"
+                href="https://www.google.com/maps/search/?api=1&query=Carrera+65+9-52+Cali+Colombia"
+                target="_blank"
+                rel="noopener"
+              >
+                Abrir ubicación en Google Maps
+              </a>
+              <a
+                class="btn btn-outline-dark"
+                href="https://wa.me/573116030744?text=Hola%2C%20quiero%20agendar%20la%20entrega%20de%20regalos%20en%20el%20acopio%20Cra.%2065%20%23%209-52%20Cali."
+                target="_blank"
+                rel="noopener"
+              >
+                Agendar entrega por WhatsApp
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Selector interactivo -->
+        <div class="sponsor-panel">
+          <h3>Confirma tu apadrinamiento en 1 clic</h3>
+          <p style="color: var(--muted);">
+            Elige cómo deseas apoyar y envíanos tu comprobante o mensaje directo por WhatsApp para sumarlo al contador de los 200 niños:
+          </p>
+          <div class="sponsor-options" role="group" aria-label="Opciones de apadrinamiento">
+            <button type="button" class="sponsor-chip active" data-msg="Hola, quiero apadrinar a 1 niño de Buenaventura en la campaña navideña.">
+              Apadrinar 1 niño
+            </button>
+            <button type="button" class="sponsor-chip" data-msg="Hola, quiero apadrinar a 3 niños de Buenaventura en la campaña navideña.">
+              Apadrinar 3 niños
+            </button>
+            <button type="button" class="sponsor-chip" data-msg="Hola, quiero apadrinar a 5 niños de Buenaventura en la campaña navideña.">
+              Apadrinar 5 niños
+            </button>
+            <button type="button" class="sponsor-chip" data-msg="Hola, quiero donar juguetes o artículos en especie para los niños de Buenaventura (acopio Cali Cra. 65 # 9-52).">
+              Donar juguetes en especie
+            </button>
+          </div>
+          <a
+            id="wa-confirm-btn"
+            class="btn btn-primary"
+            href="https://wa.me/573116030744?text=Hola%2C%20quiero%20apadrinar%20a%201%20ni%C3%B1o%20de%20Buenaventura%20en%20la%20campa%C3%B1a%20navide%C3%B1a."
+            target="_blank"
+            rel="noopener"
+          >
+            Confirmar mi aporte por WhatsApp (+57 311 603 0744)
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMPRESAS Y TRANSPARENCIA -->
+    <section class="section section-alt" id="empresas">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Alianzas Corporativas e Institucionales</span>
+          <h2>¿Representas a una empresa, fundación o entidad pública?</h2>
+          <p>
+            Invitamos a comercios, áreas de Responsabilidad Social Empresarial, almacenes y gestoras sociales a
+            sumarse con donación de juguetes, kits escolares, refrigerios o aportes institucionales.
+          </p>
+        </div>
+
+        <div class="corp-grid">
+          <div class="corp-card">
+            <span class="tier">Nivel 1</span>
+            <h3>Aliado Semilla</h3>
+            <p>10 regalos nuevos o aporte equivalente para niños y niñas de 1 a 13 años.</p>
+          </div>
+          <div class="corp-card">
+            <span class="tier">Nivel 2</span>
+            <h3>Aliado Esperanza</h3>
+            <p>25 regalos para cubrir un grupo completo de barrio o vereda rural.</p>
+          </div>
+          <div class="corp-card">
+            <span class="tier">Nivel 3</span>
+            <h3>Aliado Navidad</h3>
+            <p>50 o más regalos con mención de gratitud y registro fotográfico de entrega.</p>
+          </div>
+          <div class="corp-card">
+            <span class="tier">En especie</span>
+            <h3>Alianza Logística o Alimentaria</h3>
+            <p>Donación de juguetes, bicicletas, tablets, refrigerios infantiles o transporte Cali–Buenaventura.</p>
+          </div>
+        </div>
+
+        <div class="transparency-box" id="transparencia">
+          <div>
+            <h3>Transparencia y Respaldo Formal</h3>
+            <p>
+              La <strong>Fundación Herencia Ancestral Afrocolombiana</strong> (NIT <strong>805023216</strong>) está
+              constituida desde el 17 de abril de 2002. Ponemos a disposición de las empresas y entidades nuestra
+              documentación bancaria y trazabilidad de entregas.
+            </p>
+            <ul class="doc-list">
+              <li>✓ Certificación Bancaria Bancolombia vigente (Cuenta de Ahorros 605-000113-25)</li>
+              <li>✓ Registro histórico de entregas comunitarias en <a href="https://herenciaafro.org" target="_blank" rel="noopener" style="color: #fcd34d;">herenciaafro.org</a></li>
+              <li>✓ Recepción directa en Cali: Cra. 65 # 9-52 · Teléfono: +57 318 354 4095</li>
+              <li>✓ Correo institucional: fundaherencia2002@gmail.com</li>
+            </ul>
+          </div>
+
+          <div class="corp-actions">
+            <a class="btn btn-primary" href="docs/certificacion-bancaria-bancolombia.pdf" target="_blank" rel="noopener">
+              Descargar Certificación Bancolombia (PDF)
+            </a>
+            <a
+              class="btn btn-outline-light"
+              href="mailto:fundaherencia2002@gmail.com?subject=Alianza%20Campana%20Navidad%20Buenaventura%202026"
+            >
+              Escribir correo institucional
+            </a>
+            <a
+              class="btn btn-outline-light"
+              href="https://wa.me/573116030744?text=Hola%2C%20escribo%20en%20representaci%C3%B3n%20de%20una%20empresa%2Fentidad%20interesada%20en%20apoyar%20la%20campa%C3%B1a%20de%20Buenaventura."
+              target="_blank"
+              rel="noopener"
+            >
+              Contactar coordinación por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-title">Fundación Herencia Ancestral Afrocolombiana</div>
+        <p style="font-size: 0.92rem; max-width: 44ch;">
+          NIT 805023216 · Constituida desde 2002. Punto de acopio en Cali: Cra. 65 # 9-52. Campaña Navidad
+          Buenaventura 2026 (cierre 20 de diciembre).
+        </p>
+      </div>
+      <div>
+        <div class="footer-title">Contacto Directo</div>
+        <ul class="footer-links">
+          <li>WhatsApp: <a href="https://wa.me/573116030744" target="_blank" rel="noopener">+57 311 603 0744</a></li>
+          <li>Teléfono: <a href="tel:+573183544095">+57 318 354 4095</a></li>
+          <li>Correo: <a href="mailto:fundaherencia2002@gmail.com">fundaherencia2002@gmail.com</a></li>
+          <li>Web oficial: <a href="https://herenciaafro.org" target="_blank" rel="noopener">herenciaafro.org</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Redes Sociales</div>
+        <ul class="footer-links">
+          <li><a href="https://www.instagram.com/fundaherencia/" target="_blank" rel="noopener">Instagram: @fundaherencia</a></li>
+          <li><a href="https://www.tiktok.com/@fundaherencia" target="_blank" rel="noopener">TikTok: @fundaherencia</a></li>
+          <li><a href="https://www.youtube.com/@FUNDAHERENCIA" target="_blank" rel="noopener">YouTube: @FUNDAHERENCIA</a></li>
+          <li>Facebook: Fundación Herencia Ancestral Afrocolombiana</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <a
+    class="wa-float"
+    href="https://wa.me/573116030744?text=Hola%2C%20quiero%20apadrinar%20un%20ni%C3%B1o%20de%20Buenaventura%20en%20esta%20Navidad."
+    target="_blank"
+    rel="noopener"
+  >
+    WhatsApp · Apadrinar
+  </a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // =========================================================================
+    // CONTADOR DE AVANCE DE LA CAMPAÑA
+    // Para actualizar los regalos reunidos cada día, cambia solo el número
+    // de REGALOS_ACTUALES (por ejemplo: 18) y guarda el archivo.
+    // =========================================================================
+    const REGALOS_ACTUALES = 0;
+    const META_REGALOS = 200;
+
+    (function initProgress() {
+      const pct = Math.min(100, Math.round((REGALOS_ACTUALES / META_REGALOS) * 100));
+      document.getElementById("gifts-count").textContent = String(REGALOS_ACTUALES);
+      document.getElementById("gifts-goal").textContent = String(META_REGALOS);
+      document.getElementById("gifts-pct").textContent = pct + "%";
+      const bar = document.getElementById("progress-fill");
+      bar.style.width = pct + "%";
+      const track = bar.parentElement;
+      if (track) track.setAttribute("aria-valuenow", String(REGALOS_ACTUALES));
+    })();
+
+    // Cuenta regresiva hasta el 20 de diciembre de 2026 (hora Colombia)
+    (function initCountdown() {
+      const deadline = new Date("2026-12-20T23:59:59-05:00").getTime();
+      const elDays = document.getElementById("cd-days");
+      const elHours = document.getElementById("cd-hours");
+      const elMins = document.getElementById("cd-mins");
+
+      function update() {
+        const diff = Math.max(0, deadline - Date.now());
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const mins = Math.floor((diff / (1000 * 60)) % 60);
+        elDays.textContent = String(days);
+        elHours.textContent = String(hours).padStart(2, "0");
+        elMins.textContent = String(mins).padStart(2, "0");
+      }
+      update();
+      setInterval(update, 30000);
+    })();
+
+    // Copiar números de cuenta con aviso visual
+    (function initCopyButtons() {
+      const toast = document.getElementById("toast");
+      let timer = null;
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(timer);
+        timer = setTimeout(() => toast.classList.remove("show"), 2600);
+      }
+
+      document.querySelectorAll("[data-copy]").forEach((btn) => {
+        btn.addEventListener("click", async () => {
+          const text = btn.getAttribute("data-copy") || "";
+          const label = btn.getAttribute("data-label") || "Copiado";
+          try {
+            await navigator.clipboard.writeText(text);
+          } catch (_) {
+            const ta = document.createElement("textarea");
+            ta.value = text;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+          }
+          showToast(label);
+        });
+      });
+    })();
+
+    // Selector rápido de apadrinamiento -> enlace dinámico a WhatsApp
+    (function initSponsorChips() {
+      const chips = document.querySelectorAll(".sponsor-chip");
+      const waBtn = document.getElementById("wa-confirm-btn");
+      chips.forEach((chip) => {
+        chip.addEventListener("click", () => {
+          chips.forEach((c) => c.classList.remove("active"));
+          chip.classList.add("active");
+          const msg = chip.getAttribute("data-msg") || "";
+          waBtn.href = "https://wa.me/573116030744?text=" + encodeURIComponent(msg);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
