@@ -899,10 +899,10 @@
 
             <div>
               <div class="progress-head">
-                <span>Avance de campaña: <span id="gifts-count">0</span> de <span id="gifts-goal">200</span> niños</span>
-                <span id="gifts-pct">0%</span>
+                <span>Avance: <span id="gifts-count">10</span> de <span id="gifts-goal">200</span> niños · <strong>Faltan <span id="gifts-left">190</span></strong></span>
+                <span id="gifts-pct">5%</span>
               </div>
-              <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="200" aria-valuenow="0">
+              <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="200" aria-valuenow="10">
                 <div class="progress-fill" id="progress-fill"></div>
               </div>
             </div>
@@ -1274,13 +1274,15 @@
     // Para actualizar los regalos reunidos cada día, cambia solo el número
     // de REGALOS_ACTUALES (por ejemplo: 18) y guarda el archivo.
     // =========================================================================
-    const REGALOS_ACTUALES = 0;
+    const REGALOS_ACTUALES = 10;
     const META_REGALOS = 200;
 
     (function initProgress() {
       const pct = Math.min(100, Math.round((REGALOS_ACTUALES / META_REGALOS) * 100));
+      const left = Math.max(0, META_REGALOS - REGALOS_ACTUALES);
       document.getElementById("gifts-count").textContent = String(REGALOS_ACTUALES);
       document.getElementById("gifts-goal").textContent = String(META_REGALOS);
+      document.getElementById("gifts-left").textContent = String(left);
       document.getElementById("gifts-pct").textContent = pct + "%";
       const bar = document.getElementById("progress-fill");
       bar.style.width = pct + "%";
